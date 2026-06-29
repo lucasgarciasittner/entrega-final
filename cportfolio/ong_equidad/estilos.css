@@ -1,0 +1,400 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 40px;
+}
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo-icono {
+    width: 48px; height: 48px; background-color: #e8341a;
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; color: white; font-weight: bold; font-size: 13px;
+}
+.logo-texto { font-size: 15px; font-weight: bold; color: #1a3a5c; line-height: 1.3; }
+.logo-texto span { font-weight: normal; font-size: 12px; color: #666666; display: block; }
+.header-botones { display: flex; gap: 10px; }
+.btn-borde {
+    border: 1.5px solid #1a3a5c; background-color: transparent;
+    color: #1a3a5c; padding: 7px 16px; font-size: 12px; cursor: pointer; border-radius: 3px;
+}
+.btn-relleno {
+    border: none; background-color: #e8341a; color: white;
+    padding: 7px 16px; font-size: 12px; cursor: pointer; border-radius: 3px;
+    text-decoration: none; display: inline-block;
+}
+
+.nav-principal { background-color: #ffffff; border-bottom: 2px solid #eeeeee; display: flex; }
+.nav-principal li { list-style-type: none; display: inline-block; }
+.nav-principal li a { display: block; padding: 13px 18px; font-size: 13px; color: #333333; text-decoration: none; }
+.nav-principal li a:hover { color: #e8341a; border-bottom: 2px solid #e8341a; }
+.nav-principal li a.activo { color: #e8341a; border-bottom: 2px solid #e8341a; }
+
+.hero {
+    background-color: #1a3a5c; min-height: 260px;
+    display: flex; align-items: flex-end; padding: 40px;
+}
+.hero h1 { color: white; font-size: 26px; margin-bottom: 10px; }
+.hero p { color: #c8dff5; font-size: 14px; max-width: 520px; line-height: 1.6; }
+.hero a {
+    display: inline-block; margin-top: 16px; background-color: #e8341a;
+    color: white; padding: 9px 22px; font-size: 13px; border-radius: 3px; text-decoration: none;
+}
+
+.tarjetas { display: flex; gap: 16px; padding: 28px 40px; background-color: #f5f7fa; }
+.tarjeta {
+    background-color: white; border: 0.5px solid #dddddd;
+    border-radius: 8px; padding: 20px; text-align: center; flex: 1;
+}
+.tarjeta h3 { font-size: 14px; font-weight: bold; color: #1a3a5c; margin-bottom: 8px; }
+.tarjeta p { font-size: 13px; color: #666666; line-height: 1.5; }
+
+.titulo-seccion { text-align: center; padding: 28px 40px 12px; font-size: 18px; font-weight: bold; color: #1a3a5c; }
+
+.programas { display: flex; flex-wrap: wrap; gap: 14px; padding: 0 40px 28px; }
+.programa {
+    background-color: white; border-left: 4px solid #e8341a;
+    border-radius: 6px; padding: 18px; border: 0.5px solid #eeeeee;
+    border-left: 4px solid #e8341a; width: calc(50% - 7px);
+}
+.programa h4 { font-size: 14px; font-weight: bold; color: #1a3a5c; margin-bottom: 6px; }
+.programa p { font-size: 13px; color: #666666; line-height: 1.5; }
+
+.seccion-contenido { padding: 40px; background-color: #f5f7fa; }
+.seccion-contenido h2 { font-size: 22px; font-weight: bold; color: #1a3a5c; margin-bottom: 16px; }
+.seccion-contenido p { font-size: 14px; color: #444444; line-height: 1.8; margin-bottom: 14px; max-width: 800px; }
+
+.equipo-grid { display: flex; flex-wrap: wrap; gap: 20px; padding: 0 40px 40px; }
+.miembro {
+    background: white; border: 0.5px solid #dddddd; border-radius: 8px;
+    padding: 24px; text-align: center; width: calc(33% - 14px);
+}
+.miembro-avatar {
+    width: 70px; height: 70px; border-radius: 50%; background-color: #1a3a5c;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 22px; font-weight: bold; margin: 0 auto 12px;
+}
+.miembro h4 { font-size: 14px; font-weight: bold; color: #1a3a5c; margin-bottom: 4px; }
+.miembro p { font-size: 12px; color: #888888; }
+
+.stat-grid { display: flex; gap: 16px; padding: 28px 40px; background-color: #1a3a5c; }
+.stat { text-align: center; flex: 1; }
+.stat-num { font-size: 36px; font-weight: bold; color: #e8341a; }
+.stat-label { font-size: 12px; color: #c8dff5; margin-top: 4px; }
+
+.form-contacto { padding: 40px; max-width: 700px; }
+.campo-form { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+.campo-form label { font-size: 12px; font-weight: bold; color: #1a3a5c; letter-spacing: 0.5px; }
+.campo-form input, .campo-form textarea, .campo-form select {
+    border: 1px solid #dddddd; padding: 10px 14px; font-size: 13px;
+    color: #333333; font-family: Arial, sans-serif; outline: none; border-radius: 3px;
+}
+.campo-form input:focus, .campo-form textarea:focus { border-color: #1a3a5c; }
+.campo-form textarea { resize: vertical; min-height: 120px; }
+.form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn-enviar {
+    background-color: #e8341a; color: white; border: none;
+    padding: 12px 30px; font-size: 13px; cursor: pointer; border-radius: 3px;
+}
+
+.donacion-opciones { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.monto-btn {
+    border: 2px solid #1a3a5c; background: white; color: #1a3a5c;
+    padding: 12px 24px; font-size: 16px; font-weight: bold; cursor: pointer; border-radius: 6px;
+}
+.monto-btn:hover, .monto-btn.sel { background-color: #1a3a5c; color: white; }
+.donacion-box {
+    background: white; border: 0.5px solid #dddddd; border-radius: 8px;
+    padding: 32px; max-width: 600px; margin: 0 40px 40px;
+}
+.donacion-box h3 { font-size: 18px; font-weight: bold; color: #1a3a5c; margin-bottom: 20px; }
+.impacto-lista { list-style: none; padding: 0; }
+.impacto-lista li {
+    padding: 10px 0; border-bottom: 0.5px solid #eeeeee;
+    font-size: 13px; color: #444444; display: flex; gap: 10px; align-items: center;
+}
+.impacto-lista li::before { content: "✓"; color: #e8341a; font-weight: bold; }
+
+.footer-nav {
+    background-color: #1a3a5c; padding: 30px 40px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;
+}
+.footer-col h5 {
+    color: white; font-size: 12px; font-weight: bold;
+    margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.footer-col a { display: block; color: #aad4f5; font-size: 13px; text-decoration: none; margin-bottom: 6px; }
+.footer-col a:hover { color: white; }
+.footer-bottom { background-color: #0f2540; text-align: center; padding: 12px; color: #6a9bc5; font-size: 12px; }
+.blog-grid {
+    display: flex;
+    gap: 16px;
+    padding: 0 40px 40px;
+    flex-wrap: wrap;
+}
+
+.blog-card {
+    background-color: white;
+    border: 0.5px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: calc(33% - 11px);
+}
+
+.blog-img {
+    width: 100%;
+    height: 180px;
+    background-color: #1a3a5c;
+}
+
+.blog-contenido {
+    padding: 20px;
+}
+
+.blog-categoria {
+    display: inline-block;
+    background-color: #e8341a;
+    color: white;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 3px;
+    margin-bottom: 6px;
+}
+
+.blog-fecha {
+    display: block;
+    font-size: 11px;
+    color: #999999;
+    margin-bottom: 10px;
+}
+
+.blog-titulo {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.blog-texto {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.blog-link {
+    font-size: 13px;
+    color: #e8341a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.blog-link:hover {
+    text-decoration: underline;
+}
+
+/* CALCULADORA */
+.calculadora-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.calculadora-box {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 480px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.calculadora-header {
+    background-color: #1a3a5c;
+    padding: 24px 28px;
+}
+
+.calculadora-header h2 {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.calculadora-header p {
+    color: #aad4f5;
+    font-size: 13px;
+}
+
+.calculadora-body {
+    padding: 28px;
+}
+
+.montos-fijos {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.monto-btn-calc {
+    border: 2px solid #1a3a5c;
+    background: white;
+    color: #1a3a5c;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    flex: 1;
+    font-family: Arial, sans-serif;
+}
+
+.monto-btn-calc:hover,
+.monto-btn-calc.activo {
+    background-color: #1a3a5c;
+    color: white;
+}
+
+.input-monto {
+    width: 100%;
+    border: 1px solid #dddddd;
+    padding: 11px 14px;
+    font-size: 14px;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    outline: none;
+    border-radius: 4px;
+    margin-bottom: 14px;
+}
+
+.input-monto:focus { border-color: #1a3a5c; }
+
+.btn-calcular {
+    width: 100%;
+    background-color: #1a3a5c;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 16px;
+}
+
+.resultado-impacto {
+    background-color: #f5f7fa;
+    border-left: 4px solid #e8341a;
+    padding: 14px 16px;
+    font-size: 14px;
+    color: #1a3a5c;
+    font-weight: bold;
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 16px;
+    display: none;
+}
+
+.calculadora-footer {
+    display: flex;
+    gap: 10px;
+    padding: 0 28px 28px;
+}
+
+.btn-donar-final {
+    flex: 1;
+    background-color: #e8341a;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.btn-cerrar-calc {
+    background-color: transparent;
+    color: #888888;
+    border: 1px solid #dddddd;
+    padding: 12px 20px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+.gracias-box {
+    padding: 40px 28px;
+    text-align: center;
+}
+
+.gracias-box h2 {
+    color: #1a3a5c;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.gracias-box p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.btn-volver {
+    background-color: #1a3a5c;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+    .header { flex-direction: column; gap: 12px; padding: 16px 20px; }
+    .nav-principal { flex-wrap: wrap; }
+    .hero { padding: 30px 20px; }
+    .tarjetas { flex-direction: column; padding: 20px; }
+    .programas { padding: 0 20px 20px; }
+    .programa { width: 100%; }
+    .seccion-contenido { padding: 24px 20px; }
+    .equipo-grid { padding: 0 20px 20px; }
+    .miembro { width: 100%; }
+    .stat-grid { flex-wrap: wrap; padding: 20px; }
+    .form-contacto { padding: 24px 20px; }
+    .form-grid-2 { grid-template-columns: 1fr; }
+    .donacion-box { margin: 0 20px 20px; padding: 20px; }
+    .footer-nav { flex-direction: column; padding: 24px 20px; }
+    .blog-grid { flex-direction: column; padding: 20px; }
+    .blog-card { width: 100%; }
+}
+
+@media (min-width: 600px) and (max-width: 992px) {
+    .header { flex-wrap: wrap; gap: 10px; padding: 14px 20px; }
+    .nav-principal { flex-wrap: wrap; }
+    .hero { padding: 30px 24px; }
+    .tarjetas { flex-wrap: wrap; padding: 20px; }
+    .tarjeta { min-width: calc(50% - 8px); }
+    .programas { padding: 0 24px 24px; }
+    .programa { width: 100%; }
+    .seccion-contenido { padding: 30px 24px; }
+    .equipo-grid { padding: 0 24px 24px; }
+    .miembro { width: calc(50% - 10px); }
+    .stat-grid { flex-wrap: wrap; padding: 24px; }
+    .donacion-box { margin: 0 24px 24px; }
+    .footer-nav { flex-wrap: wrap; padding: 24px; }
+    .blog-grid { flex-wrap: wrap; padding: 24px; }
+    .blog-card { width: calc(50% - 8px); }
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donar · Fundación Compañía Social Equidad</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">
+        <div class="logo-icono">CSE</div>
+        <div class="logo-texto">Compañía Social Equidad<span>para cada persona</span></div>
+    </div>
+    <div class="header-botones">
+        <a href="donar.html" class="btn-relleno">Donar ahora</a>
+    </div>
+</div>
+
+<ul class="nav-principal">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="quienes-somos.html">Quiénes somos</a></li>
+    <li><a href="que-hacemos.html">Qué hacemos</a></li>
+    <li><a href="programas.html">Programas</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="donar.html" class="activo">Donar</a></li>
+</ul>
+
+<div class="hero">
+    <div>
+        <h1>Tu donación transforma vidas</h1>
+        <p>Cada peso que aportás se convierte en educación, alimento, salud y justicia para quienes más lo necesitan.</p>
+    </div>
+</div>
+
+<div class="stat-grid">
+    <div class="stat"><div class="stat-num">$500</div><div class="stat-label">Un kit escolar completo</div></div>
+    <div class="stat"><div class="stat-num">$1.000</div><div class="stat-label">Una semana de alimentos</div></div>
+    <div class="stat"><div class="stat-num">$2.500</div><div class="stat-label">Una consulta legal gratuita</div></div>
+    <div class="stat"><div class="stat-num">$5.000</div><div class="stat-label">Un operativo de salud</div></div>
+</div>
+<div style="padding:40px;background:#f5f7fa;text-align:center;">
+    <button onclick="abrirCalculadora()" style="background-color:#e8341a;color:white;border:none;padding:12px 30px;font-size:14px;cursor:pointer;border-radius:3px;font-family:Arial,sans-serif;">
+        💰 Calcular mi donación
+    </button>
+</div>
+
+
+
+<div style="display:flex;gap:20px;padding:0 40px 40px;background:#f5f7fa;flex-wrap:wrap;">
+    <div class="donacion-box" style="flex:1;min-width:280px;">
+        <h3>Completá tus datos</h3>
+        <div class="campo-form">
+            <label>NOMBRE Y APELLIDO</label>
+            <input type="text" placeholder="Tu nombre completo">
+        </div>
+        <div class="campo-form">
+            <label>MAIL</label>
+            <input type="email" placeholder="tu@mail.com">
+        </div>
+        <div class="campo-form">
+            <label>DESTINO DE TU DONACIÓN</label>
+            <select>
+                <option>Donde más se necesite</option>
+                <option>Programa de empleo inclusivo</option>
+                <option>Red de apoyo alimentario</option>
+                <option>Acceso a la justicia</option>
+                <option>Salud comunitaria</option>
+                <option>Educación y apoyo escolar</option>
+            </select>
+        </div>
+        <button class="btn-enviar" style="width:100%;padding:14px;font-size:14px;" onclick="alert('Gracias por tu donación! Te enviamos la confirmación por mail.')">
+            Donar ahora
+        </button>
+        <p style="font-size:11px;color:#999;margin-top:12px;text-align:center;">Tu donación está protegida con encriptación SSL. Podés cancelarla cuando quieras.</p>
+    </div>
+
+    <div style="flex:1;min-width:280px;">
+        <div class="donacion-box">
+            <h3>¿En qué se usa tu donación?</h3>
+            <ul class="impacto-lista">
+                <li>El 80% va directo a los programas y beneficiarios</li>
+                <li>El 15% cubre costos operativos y logísticos</li>
+                <li>El 5% se destina a comunicación y captación</li>
+                <li>Publicamos informes de transparencia cada año</li>
+                <li>Podés elegir el programa que querés apoyar</li>
+            </ul>
+        </div>
+        <div class="donacion-box" style="margin-top:0;">
+            <h3>Otras formas de donar</h3>
+            <p style="font-size:13px;color:#666;line-height:1.8;margin-bottom:10px;">
+                <strong>Transferencia bancaria:</strong><br>
+                CBU: 0000000000000000000000<br>
+                CUIL: 30-00000000-0
+            </p>
+            <p style="font-size:13px;color:#666;line-height:1.8;">
+                <strong>Cheques y otros medios:</strong><br>
+                Contactanos a <a href="contacto.html" style="color:#e8341a;">donaciones@equidad.org.ar</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="footer-nav">
+    <div class="footer-col">
+        <h5>La fundación</h5>
+        <a href="quienes-somos.html">Quiénes somos</a>
+        <a href="quienes-somos.html">Historia</a>
+        <a href="quienes-somos.html">Equipo</a>
+    </div>
+    <div class="footer-col">
+        <h5>Qué hacemos</h5>
+        <a href="que-hacemos.html">Programas</a>
+        <a href="programas.html">Proyectos</a>
+        <a href="que-hacemos.html">Investigación</a>
+    </div>
+    <div class="footer-col">
+        <h5>Participá</h5>
+        <a href="donar.html">Donaciones</a>
+        <a href="contacto.html">Voluntariado</a>
+        <a href="contacto.html">Alianzas</a>
+    </div>
+    <div class="footer-col">
+        <h5>Contacto</h5>
+        <a href="contacto.html">info@equidad.org.ar</a>
+        <a href="contacto.html">Redes sociales</a>
+        <a href="contacto.html">Prensa</a>
+    </div>
+</div>
+<div class="footer-bottom">© 2026 Fundación Compañía Social Equidad &nbsp;·&nbsp; Todos los derechos reservados</div>
+
+<script>
+function selMonto(btn, val) {
+    document.querySelectorAll('.monto-btn').forEach(b => b.classList.remove('sel'));
+    btn.classList.add('sel');
+    document.getElementById('otro-monto').style.display = val === 'otro' ? 'block' : 'none';
+}
+</script>
+<script>
+function abrirCalculadora() {
+    let overlay = document.createElement("div");
+    overlay.classList.add("calculadora-overlay");
+
+    overlay.innerHTML = `
+        <div class="calculadora-box">
+            <div class="calculadora-header">
+                <h2>Calculadora de impacto</h2>
+                <p>Calculá cuántos kits escolares podés donar.</p>
+            </div>
+            <div class="calculadora-body">
+                <div class="montos-fijos">
+                    <button class="monto-btn-calc" value="500">$500</button>
+                    <button class="monto-btn-calc" value="1000">$1.000</button>
+                    <button class="monto-btn-calc" value="2500">$2.500</button>
+                    <button class="monto-btn-calc" value="5000">$5.000</button>
+                </div>
+                <input type="number" id="montoDonacion" class="input-monto" placeholder="O ingresá un monto personalizado">
+                <button id="calcularImpacto" class="btn-calcular">Calcular impacto</button>
+                <p id="resultadoImpacto" class="resultado-impacto"></p>
+                <div id="form-donacion" style="display:none; margin-top:16px; border-top:1px solid #eeeeee; padding-top:16px;">
+                    <div style="margin-bottom:12px;">
+                        <label style="font-size:11px;font-weight:bold;color:#1a3a5c;letter-spacing:0.5px;display:block;margin-bottom:5px;">NOMBRE Y APELLIDO</label>
+                        <input type="text" placeholder="Tu nombre completo" style="width:100%;border:1px solid #dddddd;padding:10px 14px;font-size:13px;border-radius:3px;font-family:Arial,sans-serif;outline:none;">
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label style="font-size:11px;font-weight:bold;color:#1a3a5c;letter-spacing:0.5px;display:block;margin-bottom:5px;">MAIL</label>
+                        <input type="email" placeholder="tu@mail.com" style="width:100%;border:1px solid #dddddd;padding:10px 14px;font-size:13px;border-radius:3px;font-family:Arial,sans-serif;outline:none;">
+                    </div>
+                    <div style="margin-bottom:16px;">
+                        <label style="font-size:11px;font-weight:bold;color:#1a3a5c;letter-spacing:0.5px;display:block;margin-bottom:5px;">DESTINO DE TU DONACIÓN</label>
+                        <select style="width:100%;border:1px solid #dddddd;padding:10px 14px;font-size:13px;border-radius:3px;font-family:Arial,sans-serif;outline:none;">
+                            <option>Donde más se necesite</option>
+                            <option>Programa de empleo inclusivo</option>
+                            <option>Red de apoyo alimentario</option>
+                            <option>Acceso a la justicia</option>
+                            <option>Salud comunitaria</option>
+                            <option>Educación y apoyo escolar</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="calculadora-footer">
+                <button id="hacerDonacion" class="btn-donar-final">❤️ Hacer la donación</button>
+                <button id="cerrar" class="btn-cerrar-calc">Cerrar</button>
+            </div>
+        </div>
+    `;
+
+    document.body.appendChild(overlay);
+
+    let inputMonto = overlay.querySelector("#montoDonacion");
+    let botonCalcular = overlay.querySelector("#calcularImpacto");
+    let botonesMontoFijo = overlay.querySelectorAll(".monto-btn-calc");
+    let resultadoImpacto = overlay.querySelector("#resultadoImpacto");
+    let botonHacerDonacion = overlay.querySelector("#hacerDonacion");
+    let botonCerrar = overlay.querySelector("#cerrar");
+
+    function calcularImpacto(monto) {
+        let precioKitEscolar = 500;
+        let cantidadKits = Math.floor(monto / precioKitEscolar);
+        resultadoImpacto.style.display = "block";
+
+        if (monto <= 0) {
+            resultadoImpacto.textContent = "Ingresá un monto mayor a 0.";
+        } else if (cantidadKits === 0) {
+            resultadoImpacto.textContent = "Tu donación ayuda a acercarnos a un nuevo kit escolar.";
+        } else if (cantidadKits === 1) {
+            resultadoImpacto.textContent = "Con tu donación se puede entregar 1 kit escolar.";
+        } else {
+            resultadoImpacto.textContent = `Con tu donación se pueden entregar ${cantidadKits} kits escolares.`;
+        }
+    }
+
+    botonCalcular.addEventListener("click", function() {
+        let monto = Number(inputMonto.value);
+        calcularImpacto(monto);
+    });
+
+    botonesMontoFijo.forEach(function(boton) {
+        boton.addEventListener("click", function() {
+            botonesMontoFijo.forEach(b => b.classList.remove("activo"));
+            boton.classList.add("activo");
+            let monto = Number(boton.value);
+            inputMonto.value = "";
+            calcularImpacto(monto);
+        });
+    });
+
+    botonCerrar.addEventListener("click", function() {
+        overlay.remove();
+    });
+
+    botonHacerDonacion.addEventListener("click", function() {
+        let box = overlay.querySelector(".calculadora-box");
+        box.innerHTML = `
+            <div class="gracias-box">
+                <h2>❤️ ¡Gracias por tu donación!</h2>
+                <p>Tu aporte marca una diferencia real en la vida de muchas personas. Juntos construimos una Argentina más equitativa.</p>
+                <button class="btn-volver" id="volverHome">Volver al inicio</button>
+            </div>
+        `;
+        box.querySelector("#volverHome").addEventListener("click", function() {
+            window.location.href = "index.html";
+        });
+    });
+}
+</script>
+
+</body>
+</html>
